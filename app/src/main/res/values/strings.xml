@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Voiceling</string>
+    <string name="egg_title">Someone is in here</string>
+    <string name="egg_sub">Hold the egg and say anything</string>
+    <string name="listening">It’s listening…</string>
+    <string name="listening_sub">Let go when you’re done</string>
+    <string name="hold_longer">Hold a little longer</string>
+    <string name="no_voice">It didn’t hear you. A bit louder?</string>
+    <string name="mic_busy">The microphone is busy</string>
+    <string name="need_mic">It needs the microphone to hear you. Sound never leaves your phone.</string>
+    <string name="again">Try another sound</string>
+    <string name="unknown">Not met yet</string>
+    <string name="traits">%1$s · grown from %2$s\nTouch it to hear it sing</string>
+    <string name="traits_new">New: %1$s · from %2$s\nTouch it to hear it sing</string>
+    <string-array name="species"><item>Bell Jelly</item><item>Deep Ray</item><item>Whisper Puff</item><item>Whistle Eel</item><item>Giggle Chain</item></string-array>
+    <string-array name="hints"><item>Talks back to an ordinary voice</item><item>Only wakes for something very low</item><item>Shy. Try to whisper</item><item>Follows a whistle</item><item>Can’t resist a laugh: ha ha ha ha</item></string-array>
+    <string name="from_hz">a %1$d Hz sound</string>
+    <string name="from_breath">a breath</string>
+</resources>

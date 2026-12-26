@@ -1,0 +1,18 @@
+<resources>
+    <string name="egg_title">Có ai đó ở trong này</string>
+    <string name="egg_sub">Giữ quả trứng rồi nói gì cũng được</string>
+    <string name="listening">Nó đang nghe…</string>
+    <string name="listening_sub">Nói xong thì thả tay</string>
+    <string name="hold_longer">Giữ lâu hơn chút nhé</string>
+    <string name="no_voice">Nó chưa nghe thấy. Nói to hơn chút?</string>
+    <string name="mic_busy">Micro đang bận</string>
+    <string name="need_mic">Nó cần micro để nghe bạn. Tiếng thu không rời khỏi máy.</string>
+    <string name="again">Thử tiếng khác</string>
+    <string name="unknown">Chưa gặp</string>
+    <string name="traits">%1$s · lớn lên từ %2$s\nChạm vào để nghe nó hát</string>
+    <string name="traits_new">Loài mới: %1$s · từ %2$s\nChạm vào để nghe nó hát</string>
+    <string-array name="species"><item>Sứa Chuông</item><item>Đuối Vực Sâu</item><item>Bông Thì Thầm</item><item>Lươn Huýt Sáo</item><item>Chuỗi Khúc Khích</item></string-array>
+    <string-array name="hints"><item>Nói chuyện bình thường là nó ra</item><item>Chỉ thức dậy vì tiếng rất trầm</item><item>Nhát lắm. Thử thì thầm xem</item><item>Bơi theo tiếng huýt sáo</item><item>Nghe cười là không chịu nổi: ha ha ha ha</item></string-array>
+    <string name="from_hz">tiếng %1$d Hz</string>
+    <string name="from_breath">một hơi thở</string>
+</resources>
